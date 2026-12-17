@@ -1,8 +1,8 @@
 # postman-utils
 
 [![CI](https://github.com/phudekar/postman-utils/actions/workflows/ci.yml/badge.svg)](https://github.com/phudekar/postman-utils/actions/workflows/ci.yml)
-[![PyPI](https://img.shields.io/pypi/v/postman-utils)](https://pypi.org/project/postman-utils/)
-[![Python](https://img.shields.io/pypi/pyversions/postman-utils)](https://pypi.org/project/postman-utils/)
+[![PyPI](https://img.shields.io/pypi/v/postman-utils?cacheSeconds=3600)](https://pypi.org/project/postman-utils/)
+[![Python](https://img.shields.io/pypi/pyversions/postman-utils?cacheSeconds=3600)](https://pypi.org/project/postman-utils/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/phudekar/postman-utils/blob/main/LICENSE)
 
 Terminal utilities for the [Postman API](https://learning.postman.com/docs/developer/postman-api/intro-api/).
