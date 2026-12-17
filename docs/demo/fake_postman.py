@@ -1,6 +1,6 @@
 """Tiny stand-in for the Postman API, used to record the README demo GIFs without a real account.
 
-    python docs/demo/fake_postman.py --port 5555 --seed /tmp/postman-backups
+    python docs/demo/fake_postman.py --port 5555 --seed /tmp/postman-utils-demo
 
 --seed pre-populates a backup folder so the demo shows a mix of up to date, outdated and missing collections.
 """
