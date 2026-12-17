@@ -1,0 +1,7 @@
+# Default gitleaks rules (including `postman-api-token` for PMAK-… keys) plus project allowlist.
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Placeholders and generated files"
+paths = ['''uv\.lock''', '''docs/demo/.*\.gif''']
