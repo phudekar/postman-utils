@@ -3,7 +3,7 @@
 [![CI](https://github.com/phudekar/postman-utils/actions/workflows/ci.yml/badge.svg)](https://github.com/phudekar/postman-utils/actions/workflows/ci.yml)
 [![PyPI](https://img.shields.io/pypi/v/postman-utils)](https://pypi.org/project/postman-utils/)
 [![Python](https://img.shields.io/pypi/pyversions/postman-utils)](https://pypi.org/project/postman-utils/)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/phudekar/postman-utils/blob/main/LICENSE)
 
 Terminal utilities for the [Postman API](https://learning.postman.com/docs/developer/postman-api/intro-api/).
 Each utility is a sub-command of `postman-utils`:
@@ -38,7 +38,7 @@ An interactive terminal app (built with [Textual](https://textual.textualize.io/
 collections with when each was **last updated in Postman** and **last backed up**, flags each as
 `missing`, `outdated` or `up to date`, and lets you back up exactly the ones you pick.
 
-![Interactive backup](docs/demo/interactive.gif)
+![Interactive backup](https://raw.githubusercontent.com/phudekar/postman-utils/main/docs/demo/interactive.gif)
 
 ```sh
 postman-utils backup                       # interactive UI
@@ -63,7 +63,7 @@ postman-utils backup --backup-dir ~/pm     # flags override POSTMAN_BACKUP_DIR /
 
 ### Scripting / cron
 
-![Backup from the command line](docs/demo/cli.gif)
+![Backup from the command line](https://raw.githubusercontent.com/phudekar/postman-utils/main/docs/demo/cli.gif)
 
 ```sh
 postman-utils backup list            # table of collections + backup status
@@ -132,4 +132,4 @@ it to PyPI and creates a GitHub release with generated notes.
 
 ## License
 
-[MIT](LICENSE)
+[MIT](https://github.com/phudekar/postman-utils/blob/main/LICENSE)
